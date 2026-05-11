@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-primary-red: #E63946;
+  --color-gold-yellow: #FFB703;
+  --color-bg-cream: #FEFAE0;
+  --color-text-dark: #283618;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-cream);
+  color: var(--color-text-dark);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+/* Brutalist Shadow Utility */
+.brutalist-shadow {
+  box-shadow: 8px 8px 0px rgba(40, 54, 24, 1);
+}
+
+.brutalist-shadow-sm {
+  box-shadow: 4px 4px 0px rgba(40, 54, 24, 1);
+}
+
+.brutalist-shadow-red {
+  box-shadow: 6px 6px 0px #E63946;
+}
